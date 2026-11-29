@@ -1,0 +1,20 @@
+{
+  "name": "psutil",
+  "package": "psutil",
+  "version": "1.0.0",
+  "title": "مكتبة psutil — مراقبة العمليات والنظام للغة APL",
+  "description": "مراقبة العمليات والنظام. كلمات عربية للغة APL تلف حزمة psutil.",
+  "entry": "psutil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "psutil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "psutil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-psutil"
+}
